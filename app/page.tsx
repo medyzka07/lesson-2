@@ -23,7 +23,12 @@ export default function Home() {
       name: 'Tasks',
       description: 'A to do list app',
       href: '/prototypes/tasks',
-    },  
+    },
+    {
+      name: 'My Bookshelf',
+      description: 'A reading tracker powered by Notion — browse your books in a gallery view',
+      href: '/prototypes/my-bookshelf',
+    },
     // Add your new prototypes here like this:
     // {
     //   title: 'Your new prototype',
